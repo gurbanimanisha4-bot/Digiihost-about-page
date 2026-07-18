@@ -2,7 +2,7 @@
 
 A responsive React + Tailwind CSS implementation of the "About AG" one-page design, built as part of the React Developer assignment for DiigiiHost.
 
-Live Demo: [add your Netlify link here]
+Live Demo: https://diggihost.netlify.app/
 
 ## Tech Stack
 
