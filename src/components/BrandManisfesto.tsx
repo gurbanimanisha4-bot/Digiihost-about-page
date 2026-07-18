@@ -53,6 +53,14 @@ const Manifesto = () => {
         {/*Row 2*/}
         <div className="grid grid-cols-1 items-center gap-10 py-10 lg:grid-cols-2">
 
+          <div className="flex justify-center lg:hidden">
+            <img
+              src={founderImg}
+              alt=""
+              className="h-[220px] w-[200px] rounded-md object-cover sm:h-[260px] sm:w-[240px]"
+            />
+          </div>
+
           <div className="text-center font-black leading-[1.05] text-[#8A938F] lg:text-left">
 
             <p className="text-[28px] sm:text-[34px] lg:translate-x-4 lg:text-[40px]">
